@@ -1,0 +1,13 @@
+Code snippet
+
+# Build directories
+build/
+build_release/
+
+# Editor config
+.vscode/
+
+# Compiled binaries and artifacts
+*.o
+*.a
+*.out
